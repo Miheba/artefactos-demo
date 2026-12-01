@@ -6,31 +6,45 @@
   <meta name="robots" content="noindex">
   <title>Demos · Etiquetas MiHeba</title>
   <link rel="icon" href="assets/favicon.ico">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,700;1,600&display=swap">
-  <link rel="stylesheet" href="assets/styles.css">
+  <link rel="stylesheet" href="assets/styles.css?v=3">
 </head>
 <body>
-  <header>
-    <img src="assets/logo.png" alt="Etiquetas MiHeba">
+  <header class="topbar">
+    <div class="wrap">
+      <img src="assets/logo.png" alt="Etiquetas MiHeba">
+      <span class="pill">Demos</span>
+    </div>
   </header>
 
-  <main>
-    <p class="eyebrow">Muestras interactivas</p>
-    <h1>Nuestras <em>demos</em></h1>
-    <p class="lead">Explora las muestras interactivas de nuestros productos.</p>
-    <ul class="demos">
-      <li>
-        <a class="demo-card" href="inventra-redesign/">
-          <span class="eyebrow">Inventra</span>
-          <strong>Propuesta de rediseño</strong>
-          <span>Dashboard, catálogos y formularios en modo claro y oscuro.</span>
-        </a>
-      </li>
-    </ul>
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Muestras interactivas</p>
+      <h1>Conoce nuestros productos <em>antes de implementarlos</em></h1>
+      <p class="lead">Explora cada demo desde el navegador, sin instalar nada y con datos ficticios.</p>
+    </div>
+  </section>
+
+  <main class="wrap">
+    <a class="product" href="inventra/">
+      <div class="preview">
+        <img src="assets/inventra.png" width="1280" height="853" alt="Panel general de Inventra">
+      </div>
+      <div class="info">
+        <p class="tag">Gestión de inventario</p>
+        <h2>Inventra</h2>
+        <p class="summary">Sistema de inventario para controlar insumos, mercancía y proveedores desde un solo panel, en modo claro y oscuro.</p>
+        <ul>
+          <li>Dashboard</li>
+          <li>Insumos</li>
+          <li>Mercancía</li>
+          <li>Proveedores</li>
+          <li>Alertas de stock</li>
+        </ul>
+        <span class="cta">Abrir demo <span aria-hidden="true">&rarr;</span></span>
+      </div>
+    </a>
   </main>
 
-  <footer>Etiquetas MiHeba</footer>
+  <footer>Etiquetas MiHeba · Información de demostración</footer>
 </body>
 </html>
